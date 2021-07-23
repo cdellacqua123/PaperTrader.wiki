@@ -16,3 +16,6 @@ Account Balance
 positions
 | `margin_allowed` | boolean   | not null                  |
 |`shorting_allowed`| boolean   | not null                  |
+
+## `trade history`
+ticker, co. name, # of shares, fill price, commission $, total dr/cr
