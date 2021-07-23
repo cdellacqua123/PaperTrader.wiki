@@ -21,6 +21,6 @@ PaperTrader, a clone of Investopedia's Stock Simulator, is a website which allow
   * Only market orders will be allowed for MVP.
 
 ## 6. Trade History (1 days)
-* Logged in users will be able to see their trading history in the account.
+* Logged in users will be able to see their trading history of their account(s).
 
 ## 7. Production README (0.5 days)
