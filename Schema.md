@@ -33,15 +33,15 @@
 ## `trade_history`
 | Column Name   | Data Type | Details                                |
 |---------------|-----------|----------------------------------------|
-| history_id    | integer   | not null, primary key                  |
-| acc_id        | integer   | not null, indexed, unique, foreign key |
-| ticker        | string    | not null                               |
-| company name  | string    | not null                               |
-| num_of_shares | integer   | not null                               |
-| fill_price    | integer   | not null                               |
-| total_dr_cr   | integer   | not null                               |
-| created_at    | datetime  | not null                               |
-| updated_at    | datetime  | not null                               |
+| `history_id`  | integer   | not null, primary key                  |
+| `acc_id`      | integer   | not null, indexed, unique, foreign key |
+| `ticker`      | string    | not null                               |
+| `company_name`| string    | not null                               |
+|`num_of_shares`| integer   | not null                               |
+| `fill_price`  | integer   | not null                               |
+| `total_dr_cr` | integer   | not null                               |
+| `created_at`  | datetime  | not null                               |
+| `updated_at`  | datetime  | not null                               |
 * `acc_id` references `accounts`
 * index on `acc_id, unique: true`
 * has_one `user` through `acc_id`, source: `user_id`
