@@ -1,5 +1,5 @@
 ## `users`
-| Column Name      | Data Type | Details                   |
+| **Column Name**  | **Data Type** | **Details**                   |
 |------------------|-----------|---------------------------|
 | `id`             | integer   | not null, primary key     |
 | `username`       | string    | not null, indexed, unique |
@@ -14,7 +14,7 @@
 * `users` will have many `accounts`
 
 ## `account`
-| Column Name      | Data Type   | Details                                |
+| **Column Name**      | **Data Type**   | **Details**                                |
 |------------------|-------------|----------------------------------------|
 | `id`             | integer     | not null, primary key                  |
 | `user_id`        | integer     | not null, indexed, unique, foreign key |
@@ -31,7 +31,7 @@
 * has one `trade_history`
 
 ## `trade_history`
-| Column Name   | Data Type | Details                                |
+| **Column Name**   | **Data Type** | **Details**                                |
 |---------------|-----------|----------------------------------------|
 | ` id`         | integer   | not null, primary key                  |
 | `acc_id`      | integer   | not null, indexed, unique, foreign key |
