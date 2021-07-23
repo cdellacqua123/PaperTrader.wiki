@@ -1,7 +1,7 @@
 ## `users`
 | Column Name      | Data Type | Details                   |
 |------------------|-----------|---------------------------|
-| `user_id`        | integer   | not null, primary key     |
+| `id`             | integer   | not null, primary key     |
 | `username`       | string    | not null, indexed, unique |
 | `email`          | string    | not null, indexed, unique |
 | `password_digest`| string    | not null                  |
@@ -16,7 +16,7 @@
 ## `account`
 | Column Name      | Data Type   | Details                                |
 |------------------|-------------|----------------------------------------|
-| `account_id`     | integer     | not null, primary key                  |
+| `id`             | integer     | not null, primary key                  |
 | `user_id`        | integer     | not null, indexed, unique, foreign key |
 | `account_name`   | string      | not null                               |
 | `balance`        | integer     | not null                               |
@@ -33,7 +33,7 @@
 ## `trade_history`
 | Column Name   | Data Type | Details                                |
 |---------------|-----------|----------------------------------------|
-| `history_id`  | integer   | not null, primary key                  |
+| ` id`         | integer   | not null, primary key                  |
 | `acc_id`      | integer   | not null, indexed, unique, foreign key |
 | `ticker`      | string    | not null                               |
 | `company_name`| string    | not null                               |
