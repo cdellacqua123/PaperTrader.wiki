@@ -44,4 +44,4 @@
 | `updated_at`  | datetime  | not null                               |
 * `acc_id` references `accounts`
 * index on `acc_id, unique: true`
-* has_one `user` through `acc_id`, source: `user_id`
+* has_one `user` through `acc_id, source: user_id`
