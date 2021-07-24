@@ -40,5 +40,5 @@
 | `updated_at`  | datetime  | not null                               |
 * `acc_id` references `accounts`
 * index on `acc_id, unique: true`
-* `trades` will be an object with a key of the ticker symbol of the stock that was traded & the value will be an array of details of the trade (such as number of shares, fill-price, total dr/cr, & timestamp of when it occurred.
+* `trades` will be an object with a key of the ticker symbol of the stock that was traded & the value will be an array of details of the trade (number of shares, fill-price, total dr/cr, & timestamp of when it occurred).
 * has_one `user` through `acc_id, source: user_id`
