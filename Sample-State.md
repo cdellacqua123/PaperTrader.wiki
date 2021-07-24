@@ -1,3 +1,4 @@
+```javascript
  {
     entities: {
         users: {
@@ -68,6 +69,7 @@
     }
  }
 
-Notes about this sample state: 
-* First user has 2 accounts, second user has 1 account
-* History does have a nest object with an array inside, I believe this will still be an efficient way to track history of trades specific to an account.
+// Notes about this sample state: 
+// * First user has 2 accounts, second user has 1 account
+// * History does have a nested object with an array inside of it, I believe this will still be an efficient way to track history of 
+//   trades specific to an account.
