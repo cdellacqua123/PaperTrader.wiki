@@ -3,7 +3,7 @@ PaperTrader, a clone of Investopedia's Stock Simulator, is a website which allow
 ## 1. Hosting
 
 ## 2. New account creation, login, guest login (2 days)
-* New users can create an account & set the parameters for their account (how much starting cash, will shorting stocks be allowed, will margin trading be allowed, etc.)
+* New users can create an account & set the parameters for their account (how much starting cash, will shorting stocks be allowed, etc.)
 * Existing users can login & logout of their account
 * Guests can start trading in a newly created fake account with a set $ amount but any account performance will not be saved after exiting the site.
 
@@ -22,5 +22,8 @@ PaperTrader, a clone of Investopedia's Stock Simulator, is a website which allow
 
 ## 6. Trade History (1 days)
 * Logged in users will be able to see their trading history of their account(s).
+
+## 6. Trading on Margin (Bonus)
+* Users will be able to trade on margin, starting with a set minimum margin requirement of FINRA's 25% across the board. Once successful, will allow users to input their own requirements either on an account level or on specific stocks with 25% being the lowest.
 
 ## 7. Production README (0.5 days)
