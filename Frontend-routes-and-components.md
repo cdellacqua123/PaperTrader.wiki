@@ -9,7 +9,5 @@
      * `HistoryIndex`
 * `/users/:userid/edit`
   * `AccountForm`
-* `/users/:userid/edit`
-  * `AccountForm`
-
-//still have to do page to enter trade
+* `/trades` `(protected route)`
+  * `NewTradesForm`
