@@ -21,24 +21,31 @@
 | `account_name`   | string      | not null                               |
 | `balance`        | integer     | not null                               |
 | `positions`      | object/hash | not null                               |
+| `trade_hist`     | array       | not null                               |
 |`shorting_allowed`| boolean     | not null                               |
 | `created_at`     | datetime    | not null                               |
 | `updated_at`     | datetime    | not null                               |
 * `user_id` references `users`
 * index on `user_id, unique: true`
 * belongs to `user`
-* has one `trade_history`
+* has many `trades`
+* `tradeHist` will have an array of `trades.id`
 * for bonus of adding margin, `margin` will be added as a column as a data type `boolean` and will be `not null`
 
-## `trade_history`
+## `trades`
 | **Column Name**   | **Data Type** | **Details**                                |
 |---------------|-----------|----------------------------------------|
 | ` id`         | integer   | not null, primary key                  |
 | `acc_id`      | integer   | not null, indexed, unique, foreign key |
-| `trades`      | object | not null                               |
+| `action`      | string    | not null                               |
+| `ticker`      | string    | not null                               |
+| `num_shares`  | integer   | not null                               |
+| `fill_Price`  | integer   | not null                               |
+| `total_Dr_Cr` | integer   | not null                               |
+| `fill_Price`  | integer   | not null                               |
 | `created_at`  | datetime  | not null                               |
 | `updated_at`  | datetime  | not null                               |
 * `acc_id` references `accounts`
 * index on `acc_id, unique: true`
-* `trades` will be an object with a key of the ticker symbol of the stock that was traded & the value will be an array of details of the trade (number of shares, fill-price, total dr/cr, & timestamp of when it occurred).
+* `created_at` will log the day & time the user places a trade, will be logged as `date` in Sample State
 * has_one `user` through `acc_id, source: user_id`
