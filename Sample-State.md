@@ -46,35 +46,35 @@
             400: {
                 id: 400,
                 acctId: 501,
-                ticker: 'ABC',
+                symbol: 'ABC',
                 shares: 100,
                 price: 51.23
             },
             401: {
                 id: 401,
                 acctId: 501,
-                ticker: 'XYZ',
+                symbol: 'XYZ',
                 shares: 200,
                 price: 26.32
             },
             402: {
                 id: 402,
                 acctId: 502,
-                ticker: 'AAAA',
+                symbol: 'AAAA',
                 shares: -100,
                 price: 62.31
             },
             403: {
                 id: 403,
                 acctId: 502,
-                ticker: 'BBBB',
+                symbol: 'BBBB',
                 shares: -50,
                 price: 101.89
             },
             404: {
                 id: 404,
                 acctId: 503,
-                ticker: 'ABC',
+                symbol: 'ABC',
                 shares: 498,
                 price: 50.19
             }
