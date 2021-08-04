@@ -45,35 +45,35 @@
         positions: {
             400: {
                 id: 400,
-                acctNum: 501,
+                acctId: 501,
                 ticker: 'ABC',
                 shares: 100,
                 price: 51.23
             },
             401: {
                 id: 401,
-                acctNum: 501,
+                acctId: 501,
                 ticker: 'XYZ',
                 shares: 200,
                 price: 26.32
             },
             402: {
                 id: 402,
-                acctNum: 502,
+                acctId: 502,
                 ticker: 'AAAA',
                 shares: -100,
                 price: 62.31
             },
             403: {
                 id: 403,
-                acctNum: 502,
+                acctId: 502,
                 ticker: 'BBBB',
                 shares: -50,
                 price: 101.89
             },
             404: {
                 id: 404,
-                acctNum: 503,
+                acctId: 503,
                 ticker: 'ABC',
                 shares: 498,
                 price: 50.19
