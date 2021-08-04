@@ -19,7 +19,7 @@
                 userId: 123,
                 accountName: "long account",
                 balance: 4613.00,
-                positions: [400, 401],
+                equities: [400, 401],
                 shorting: false,
                 tradeHist: [600, 601, 604, 605]
             },
@@ -28,7 +28,7 @@
                 userId: 123,
                 accountName: "short account",
                 balance: 3674.50,
-                positions: [402, 403],
+                equities: [402, 403],
                 shorting: true,
                 tradeHist: [602, 606]
             },
@@ -37,7 +37,7 @@
                 userId: 124,
                 accountName: "all or nothing",
                 balance: 5.38,
-                postitions: {ABC: [498, 50.19]},
+                equities: {ABC: [498, 50.19]},
                 shorting: true,
                 tradeHist: [603]
             }
