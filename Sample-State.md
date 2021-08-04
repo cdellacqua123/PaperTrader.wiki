@@ -19,7 +19,7 @@
                 userId: 123,
                 accountName: "long account",
                 balance: 4613.00,
-                positions: {ABC: [100, 51.23], XYZ: [200, 26.32]},
+                positions: [400, 401],
                 shorting: false,
                 tradeHist: [600, 601, 604, 605]
             },
@@ -28,7 +28,7 @@
                 userId: 123,
                 accountName: "short account",
                 balance: 3674.50,
-                positions: {AAAA: [-100, 62.31], BBBB: [-50, 101.89]},
+                positions: [402, 403],
                 shorting: true,
                 tradeHist: [602, 606]
             },
@@ -40,6 +40,43 @@
                 postitions: {ABC: [498, 50.19]},
                 shorting: true,
                 tradeHist: [603]
+            }
+        },
+        positions: {
+            400: {
+                id: 400,
+                acctNum: 501,
+                ticker: 'ABC',
+                shares: 100,
+                price: 51.23
+            },
+            401: {
+                id: 401,
+                acctNum: 501,
+                ticker: 'XYZ',
+                shares: 200,
+                price: 26.32
+            },
+            402: {
+                id: 402,
+                acctNum: 502,
+                ticker: 'AAAA',
+                shares: -100,
+                price: 62.31
+            },
+            403: {
+                id: 403,
+                acctNum: 502,
+                ticker: 'BBBB',
+                shares: -50,
+                price: 101.89
+            },
+            404: {
+                id: 404,
+                acctNum: 503,
+                ticker: 'ABC',
+                shares: 498,
+                price: 50.19
             }
         },
         trades: {
