@@ -20,7 +20,7 @@
 | `user_id`        | integer     | not null, indexed, foreign key         |
 | `account_name`   | string      | not null                               |
 | `balance`        | integer     | not null                               |
-| `positions`      | array       | not null                               |
+| `equities`       | array       | not null                               |
 | `trade_hist`     | array       | not null                               |
 |`shorting_allowed`| boolean     | not null                               |
 | `created_at`     | datetime    | not null                               |
@@ -28,9 +28,9 @@
 * `user_id` references `users`
 * index on `user_id, unique: true`
 * belongs to `user`
-* has many `positions`
+* has many `equities`
 * has many `trades`
-* `positions` will have an array of `positions.id`
+* `equities` will have an array of `positions.id`
 * `tradeHist` will have an array of `trades.id`
 * for bonus of adding margin, `margin` will be added as a column as a data type `boolean` and will be `not null`
 
