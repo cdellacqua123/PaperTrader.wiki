@@ -18,28 +18,20 @@
                 id: 501,
                 userId: 123,
                 accountName: "long account",
-                balance: 4613.00,
-                equities: [400, 401],
-                shorting: false,
-                tradeHist: [600, 601, 604, 605]
+                balance: 4613.00
             },
             502: {
                 id: 502,
                 userId: 123,
                 accountName: "short account",
-                balance: 3674.50,
-                equities: [402, 403],
-                shorting: true,
-                tradeHist: [602, 606]
+                balance: 3674.50
             },
             503: {
                 id: 503,
                 userId: 124,
                 accountName: "all or nothing",
                 balance: 5.38,
-                equities: {ABC: [498, 50.19]},
-                shorting: true,
-                tradeHist: [603]
+                shorting: true
             }
         },
         positions: {
@@ -163,4 +155,3 @@
 
 // Notes about this sample state: 
 // * First user has 2 accounts, second user has 1 account
-// * tradeHist in accounts is an array of trade.id's
